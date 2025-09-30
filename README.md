@@ -57,7 +57,7 @@ https://github.com/user-attachments/assets/b115c62a-99b5-4f0a-b3d3-3059a30492d8
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/shubhamsharma-10/Conscious.git
+git clone https://github.com/shubhamsharma-10/Better-Uptime-v2.git
 cd Better-Uptime
 ```
 
